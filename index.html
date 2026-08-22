@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio pessoal de Eduarda Arruda">
+    <title>Eduarda Arruda | Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho e menu principal: as âncoras levam às quatro seções. -->
+    <header class="header">
+        <nav class="nav container" aria-label="Navegação principal">
+            <a class="logo" href="#inicio">EA<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-list" id="navList">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema">
+                ☾
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção inicial de apresentação -->
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+                <div>
+                    <p class="eyebrow">PORTFÓLIO PESSOAL</p>
+                    <h1>Olá, eu sou <span>Eduarda.</span></h1>
+                    <p class="hero-text">
+                        Estudante de Análise e Desenvolvimento de Sistemas, apaixonada por
+                        tecnologia e em constante aprendizado para transformar ideias em projetos.
+                    </p>
+                    <div class="hero-buttons">
+                        <a class="btn primary" href="#portfolio">Ver meus projetos</a>
+                        <a class="btn secondary" href="#contato">Entrar em contato</a>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <div class="avatar">
+                        <img src="eduarda.jpg" alt="Minha foto">
+                    </div>
+                    <p>Desenvolvimento Web</p>
+                    <small>HTML • CSS • JavaScript</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1. SOBRE MIM -->
+        <section class="section" id="sobre">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">01 — SOBRE MIM</p>
+                    <h2>Um pouco sobre quem eu sou</h2>
+                </div>
+
+                <div class="about-grid">
+                    <article class="card about-main">
+                        <h3>Olá! 👋</h3>
+                        <p>
+                            Meu nome é Eduarda Arruda. Sou estudante de Análise e Desenvolvimento
+                            de Sistemas e estou construindo minha carreira na área de tecnologia.
+                        </p>
+                        <p>
+                            Gosto de aprender na prática, criar projetos e descobrir como as
+                            diferentes tecnologias podem ser usadas para resolver problemas.
+                            Atualmente, meus estudos envolvem desenvolvimento web, programação
+                            e construção de aplicações.
+                        </p>
+                    </article>
+
+                    <aside class="card facts">
+                        <h3>Interesses</h3>
+                        <ul>
+                            <li>💻 Desenvolvimento web</li>
+                            <li>🐍 Python</li>
+                            <li>⚡ JavaScript</li>
+                            <li>🎨 Interfaces e design</li>
+                            <li>🚀 Novas tecnologias</li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. FORMAÇÃO -->
+        <section class="section section-alt" id="formacao">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">02 — FORMAÇÃO</p>
+                    <h2>Minha trajetória de estudos</h2>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <span class="timeline-dot"></span>
+                        <div class="card">
+                            <span class="tag">EM ANDAMENTO</span>
+                            <h3>Análise e Desenvolvimento de Sistemas</h3>
+                            <p class="institution">UNINTER</p>
+                            <p>
+                                Formação tecnológica com estudos em programação, desenvolvimento
+                                web, banco de dados e fundamentos de sistemas.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-dot"></span>
+                        <div class="card">
+                            <span class="tag">CONCLUÍDO</span>
+                            <h3>Técnico em Administração</h3>
+                            <p class="institution">SENAC</p>
+                            <p>
+                                Formação técnica voltada para administração, organização,
+                                processos e conhecimentos do ambiente empresarial.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="skills">
+                    <h3>Conhecimentos em desenvolvimento</h3>
+                    <div class="skill-list">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Python</span>
+                        <span>Java</span>
+                        <span>Git & GitHub</span>
+                        <span>SQL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PORTFÓLIO -->
+        <section class="section" id="portfolio">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">03 — PORTFÓLIO</p>
+                    <h2>Projetos que já desenvolvi</h2>
+                    <p>Uma seleção de projetos para acompanhar minha evolução na programação.</p>
+                </div>
+
+                <div class="projects">
+                    <article class="project-card">
+                        <div class="project-number">01</div>
+                        <h3>Amigo Secreto</h3>
+                        <p>
+                            Projeto desenvolvido com JavaScript para praticar lógica,
+                            manipulação de elementos e interação com o usuário.
+                        </p>
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                        <a href="https://github.com/dudadpa/desafio-amigo-secreto.git" target="_blank" rel="noopener noreferrer">
+                            Ver no GitHub ↗
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">02</div>
+                        <h3>Conversor de Moedas</h3>
+                        <p>
+                            Aplicação criada para praticar JavaScript, consumo de API
+                            e apresentação de informações de forma dinâmica.
+                        </p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>APIs REST</span>
+                        </div>
+                        <a href="https://github.comdudadpa/desafio-conversor-de-moedas.git" target="_blank" rel="noopener noreferrer">
+                            Ver no GitHub ↗
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">03</div>
+                        <h3>Canil Siciliano</h3>
+                        <p>
+                            Desenvolvimento de site para ONG de adoção animal com intuíto de praticar a criação de sites.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="https://github.com/dudadpa/website_canilsiciliano.git" target="_blank" rel="noopener noreferrer">
+                            Ver no GitHub ↗
+                        </a>
+                    </article>
+                </div>
+
+                <p class="portfolio-note">
+                    Os links acima são pontos de acesso aos projetos diretamente no GitHub.
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. CONTATO -->
+        <section class="section section-alt" id="contato">
+            <div class="container contact-grid">
+                <div class="section-heading">
+                    <p class="eyebrow">04 — CONTATO</p>
+                    <h2>Vamos conversar?</h2>
+                    <p>
+                        Preencha o formulário. O JavaScript fará a validação dos campos.
+                    </p>
+                </div>
+
+                <form class="contact-form card" id="contactForm" novalidate>
+                    <div class="field">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome">
+                        <small class="error" id="nomeError"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="voce@email.com">
+                        <small class="error" id="emailError"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem..."></textarea>
+                        <small class="error" id="mensagemError"></small>
+                    </div>
+
+                    <button class="btn primary submit-btn" type="submit">Enviar mensagem</button>
+                    <p class="success-message" id="successMessage" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© 2026 Eduarda Arruda — Portfólio pessoal</p>
+            <a href="#inicio">Voltar ao início ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
